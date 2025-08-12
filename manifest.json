@@ -1,0 +1,12 @@
+{
+  "name": "Replacer Refactor",
+  "id": "the-replacer",
+  "api": "1.0.0",
+  "main": "code.js",
+  "capabilities": [],
+  "editorType": ["figma"],
+  "ui": "ui.html",
+  "networkAccess": {
+    "allowedDomains": ["https://api.groq.com"]
+  }
+} 
